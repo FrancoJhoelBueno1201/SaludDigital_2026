@@ -15,9 +15,6 @@ SaludDigital_2026/
 ├── Jenkins/              capturas de Jenkins (job_jenkins1..5.png)
 ├── git/                  capturas de Repositorio GitHub (1_Crear Carpetas...6_.png)
 ├── scripts/         notebooks 1 al 6 (una fase por notebook)
-├── .env            conexion
-├── .env.example    ejemplo conexiones
-├── .gitignore      que archivos no se desea subir
 ├── main.py          orquestador opcional
 └── README.md
 ```
