@@ -63,5 +63,5 @@ python main.py                 # o ejecutar los notebooks 1 → 6 en VS Code
 ## 👨‍🏫 Autor
 Proyecto desarrollado aplicando conceptos de Big Data, VS Code, Python, MongoDB y Jenkins.
 
-**Franco Jhoel Bueno Quiroz** 
+**Franco Jhoel Bueno Quiroz** · Ciclo V
 Fecha: 14.12.2026
