@@ -10,13 +10,15 @@ Prototipo funcional para el **Centro Médico Bienestar 2026**: simula datos de p
 SaludDigital_2026/
 ├── data/            pacientes.csv (100 000 registros sucios), base.csv (esquema)
 ├── database/        pacientes_clean.csv (datos depurados)
+├── Evidence/             capturas de commits (1er_commit..6to_commit.png)
 ├── reports/         gráficos PNG + reporte tabular
-├── ci/              capturas de Jenkins (job_jenkins1..5.png)
-├── git/             capturas de commits (1er_commit..6to_commit.png)
+├── Jenkins/              capturas de Jenkins (job_jenkins1..5.png)
+├── git/                  capturas de Repositorio GitHub (1_Crear Carpetas...6_.png)
 ├── scripts/         notebooks 1 al 6 (una fase por notebook)
+├── .env            conexion
+├── .env.example    ejemplo conexiones
+├── .gitignore      que archivos no se desea subir
 ├── main.py          orquestador opcional
-├── Jenkinsfile      pipeline de integración continua
-├── requirements.txt
 └── README.md
 ```
 
@@ -63,5 +65,5 @@ python main.py                 # o ejecutar los notebooks 1 → 6 en VS Code
 ## 👨‍🏫 Autor
 Proyecto desarrollado aplicando conceptos de Big Data, VS Code, Python, MongoDB y Jenkins.
 
-**Franco Jhoel Bueno Quiroz** · Ciclo V
+**Franco Jhoel Bueno Quiroz** 
 Fecha: 14.12.2026
